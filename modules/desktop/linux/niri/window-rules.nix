@@ -38,6 +38,12 @@ delib.module {
           }
           {
             window-rule = {
+              match._props.app-id = "^org\\.ladybird\\.Ladybird$";
+              opacity = 1.0;
+            };
+          }
+          {
+            window-rule = {
               match._props = {
                 app-id = "^vivaldi-.*-Default$";
                 title = "Twitch";
