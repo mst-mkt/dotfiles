@@ -21,6 +21,7 @@ delib.module {
     home.packages =
       with pkgs;
       [
+        ladybird
         slack
         vivaldi
       ]
