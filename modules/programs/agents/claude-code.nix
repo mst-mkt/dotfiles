@@ -59,6 +59,9 @@ delib.module {
             "Bash(gh api *repos/* --input *)"
             "Bash(gh api graphql *mutation*)"
           ];
+          deny = [
+            "AskUserQuestion"
+          ];
         };
         skipAutoPermissionPrompt = true;
 
