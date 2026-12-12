@@ -16,5 +16,10 @@ delib.module {
       createDirectories = true;
       setSessionVariables = false;
     };
+
+    xdg.mimeApps = {
+      enable = true;
+      defaultApplicationPackages = [ pkgs.vivaldi ];
+    };
   };
 }
