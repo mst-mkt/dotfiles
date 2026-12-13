@@ -1,6 +1,7 @@
 {
   delib,
   host,
+  lib,
   pkgs,
   ...
 }:
@@ -19,7 +20,7 @@ delib.module {
 
     xdg.mimeApps = {
       enable = true;
-      defaultApplicationPackages = [ pkgs.vivaldi ];
+      defaultApplicationPackages = lib.optionals host.guiFeatured [ pkgs.vivaldi ];
     };
   };
 }
