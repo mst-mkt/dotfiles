@@ -67,6 +67,7 @@ delib.module {
 
         cleanupPeriodDays = 9999;
         autoMemoryEnabled = false;
+        idleCompaction = false;
 
         attribution = {
           commit = lib.mkIf host.isPersonal "";
