@@ -1862,11 +1862,11 @@
     "skills": {
       "flake": false,
       "locked": {
-        "lastModified": 1789581917,
-        "narHash": "sha256-AmTfo3Osl1/mYu9Uir8M8MhzZUoNN9YArk7T9btPmck=",
+        "lastModified": 1795714041,
+        "narHash": "sha256-Y3azOc8vToWFrMkCiuzoP/dzeAYkcqEA0oA788sMX+g=",
         "owner": "mst-mkt",
         "repo": "skills",
-        "rev": "fffc9bf8e066d4b9a2d7dddbb958d010e6912cc8",
+        "rev": "37fa3748d0795619efe2ca8313f852ef8f304cb2",
         "type": "github"
       },
       "original": {
