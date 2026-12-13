@@ -907,11 +907,11 @@
     "misskey": {
       "flake": false,
       "locked": {
-        "lastModified": 1795688156,
-        "narHash": "sha256-yt6JUsWrPx01O34DleND9dnK/Ap9L7SkYRDm5kW3fl0=",
+        "lastModified": 1797080657,
+        "narHash": "sha256-/8bafn4VSkUn6DXT9ljYqv73SPoHLzYjJuDkfqRXIJc=",
         "owner": "flestudio",
         "repo": "flestudio",
-        "rev": "f14aeee1bdb6a97e8f5d1ff3ecfb570cc5ad608c",
+        "rev": "94c43586fb2e84f3ff5561a4e0f8e6cda4beac5b",
         "type": "github"
       },
       "original": {
@@ -1321,6 +1321,22 @@
       "original": {
         "owner": "nix-community",
         "repo": "nixpkgs.lib",
+        "type": "github"
+      }
+    },
+    "nixpkgs-master": {
+      "locked": {
+        "lastModified": 1797168738,
+        "narHash": "sha256-LXLektgxfe14ruCeEz88n4jCK+YCCgjYSgoeEBHyA8c=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "918ef99e01f99762dc9d9a63958762abd2fa33ba",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "master",
+        "repo": "nixpkgs",
         "type": "github"
       }
     },
@@ -1758,6 +1774,7 @@
         "nix-vscode-extensions": "nix-vscode-extensions",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_10",
+        "nixpkgs-master": "nixpkgs-master",
         "nur-packages": "nur-packages",
         "nuten": "nuten",
         "omniwm": "omniwm",

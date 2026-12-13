@@ -18,14 +18,18 @@ delib.module {
     services.misskey = {
       enable = true;
 
-      package = (pkgs.misskey.override { nodejs = pkgs.nodejs_26; }).overrideAttrs (prev: {
-        inherit ((lib.importJSON "${inputs.misskey}/package.json")) version;
-        src = inputs.misskey;
-        postPatch = "";
-        pnpmDeps = prev.pnpmDeps.overrideAttrs {
-          outputHash = "sha256-gCjF2HRCIGgHAvfFTvOXuGyCXoJquIfjKCo6OchFKGo=";
-        };
-      });
+      package =
+        (pkgs.misskey.override {
+          nodejs = inputs.nixpkgs-master.legacyPackages.${pkgs.stdenv.hostPlatform.system}.nodejs_26;
+        }).overrideAttrs
+          (prev: {
+            inherit ((lib.importJSON "${inputs.misskey}/package.json")) version;
+            src = inputs.misskey;
+            postPatch = "";
+            pnpmDeps = prev.pnpmDeps.overrideAttrs {
+              outputHash = "sha256-yhU8oPhrT7KREJ/kKp7OgZVDOCogE+Vfkz1IIyNhfEI=";
+            };
+          });
 
       database.createLocally = true;
       redis.createLocally = true;
