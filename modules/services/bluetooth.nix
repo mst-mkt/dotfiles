@@ -1,4 +1,9 @@
-{ delib, host, ... }:
+{
+  delib,
+  host,
+  pkgs,
+  ...
+}:
 
 delib.module {
   name = "services.bluetooth";
@@ -10,5 +15,7 @@ delib.module {
       enable = true;
       powerOnBoot = true;
     };
+
+    environment.systemPackages = [ pkgs.bluetui ];
   };
 }
