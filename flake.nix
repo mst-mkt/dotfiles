@@ -216,6 +216,10 @@
     serenity-emoji = {
       url = "github:mst-mkt/serenity-emoji";
     };
+    wlctl = {
+      url = "github:aashish-thapa/wlctl";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     claude-output-styles = {
       url = "git+https://gist.github.com/mst-mkt/591493bb7c12c8a5774b0ffe3d80d5cf";
