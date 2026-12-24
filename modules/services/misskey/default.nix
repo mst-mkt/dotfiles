@@ -44,6 +44,8 @@ delib.module {
       };
     };
 
+    services.postgresql.extensions = ps: [ ps.pgroonga ];
+
     systemd.services.misskey = {
       environment.HOME = "/var/lib/misskey";
       serviceConfig = {
