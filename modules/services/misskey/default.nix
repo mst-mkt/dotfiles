@@ -39,7 +39,7 @@ delib.module {
         port = 3000;
         id = "aid";
         trustProxy = true;
-        fulltextSearch.provider = "sqlLike";
+        fulltextSearch.provider = "sqlPgroonga";
         sentryForBackend.options.dsn = "@SENTRY_DSN@";
       };
     };
