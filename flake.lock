@@ -907,11 +907,11 @@
     "misskey": {
       "flake": false,
       "locked": {
-        "lastModified": 1797080657,
-        "narHash": "sha256-/8bafn4VSkUn6DXT9ljYqv73SPoHLzYjJuDkfqRXIJc=",
+        "lastModified": 1798346053,
+        "narHash": "sha256-xMH/JFikNkkrM2BRA2SWNQWP3O3iGYMhEbfF/tHlQHs=",
         "owner": "flestudio",
         "repo": "flestudio",
-        "rev": "94c43586fb2e84f3ff5561a4e0f8e6cda4beac5b",
+        "rev": "b2288ac86dc302c38b4833433da99384fcdc846e",
         "type": "github"
       },
       "original": {
@@ -1326,11 +1326,11 @@
     },
     "nixpkgs-master": {
       "locked": {
-        "lastModified": 1797168738,
-        "narHash": "sha256-LXLektgxfe14ruCeEz88n4jCK+YCCgjYSgoeEBHyA8c=",
+        "lastModified": 1798350645,
+        "narHash": "sha256-m0jzG62MyyfIULD1ik9NL7mRibY8WpYr1E7XxOdpHqg=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "918ef99e01f99762dc9d9a63958762abd2fa33ba",
+        "rev": "6a7f738ddb0c1637ce05d1116c9e0fc79d4a2b46",
         "type": "github"
       },
       "original": {

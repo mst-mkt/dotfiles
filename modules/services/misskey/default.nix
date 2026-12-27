@@ -27,7 +27,7 @@ delib.module {
             src = inputs.misskey;
             postPatch = "";
             pnpmDeps = prev.pnpmDeps.overrideAttrs {
-              outputHash = "sha256-yhU8oPhrT7KREJ/kKp7OgZVDOCogE+Vfkz1IIyNhfEI=";
+              outputHash = "sha256-faWsOMDSaQSSZQLE7Wq6eXCvWNTtU8tw4oCJta56s2s=";
             };
           });
 
